@@ -41,6 +41,7 @@ Eddy에 설정하려는 값을 아래 내용과 같은 형태로 USB 메모리�
 #! /bin/sh
 
 ### name 설정은 이곳에 한번만 설정하여야 합니다.
+
 def name DEVICE_NAME
 
 def ip 192.168.0.223
