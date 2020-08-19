@@ -36,6 +36,8 @@ while true; do
 
 set_params.sh 파일을 USB 메모리에 복사한다.<br>
 Eddy에 설정하려는 값을 아래 내용과 같은 형태로 USB 메모리의 set_params.sh 파일을 수정한다.<br>
+def 명령 이용방법 참고한다. https://github.com/leesy24/Eddy-S4M_v2.5_filesystem/wiki/How-to-use-def-command<br>
+
 (주의) name 설정은 처음에 한번만 설정하여야 합니다.<br>
 (Caution) The name setting must be set first and only once.<br>
 (참고) "def save" 명령은 상위 스크립트에서 실행하므로 입력하지 않아도 됩니다.<br>
