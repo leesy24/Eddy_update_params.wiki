@@ -1,7 +1,7 @@
 Eddy에서...<br>
 On Eddy...<br>
 
-1. 아래 파일들을 Eddy의 /flash 디렉토리에 복사한다.<br>
+### 아래 파일들을 Eddy의 /flash 디렉토리에 복사한다.<br>
 Copy the following files to /flash directory on Eddy.<br>
 
 ```
@@ -12,7 +12,7 @@ Copy the following files to /flash directory on Eddy.<br>
 ...
 ```
 
-1. 시작 스크립트에 update_params.sh 와 & 를 추가한다. (예. ttySerial.sh)<br>
+### 시작 스크립트에 update_params.sh 와 & 를 추가한다. (예. ttySerial.sh)<br>
 Add update_params.sh with & on start script(ex. ttySerial.sh)<br>
 
 ```
@@ -34,7 +34,7 @@ while true; do
 ...
 ```
 
-1. set_params.sh 파일을 USB 메모리에 복사한다.<br>
+### set_params.sh 파일을 USB 메모리에 복사한다.<br>
 Eddy에 설정하려는 값을 아래 내용과 같은 형태로 USB 메모리의 set_params.sh 파일을 수정한다.<br>
 
 ```
@@ -47,7 +47,7 @@ def ip 192.168.0.223
 ...
 ```
 
-1. def 명령 이용방법 참고한다. 
+### def 명령 이용방법 참고한다. 
 * [How to use def command](https://github.com/leesy24/Eddy-S4M_v2.5_filesystem/wiki/How-to-use-def-command)<br>
 
 (주의) name 설정은 처음에 한번만 설정하여야 합니다.<br>
@@ -56,4 +56,4 @@ def ip 192.168.0.223
 (Ref.) "def save" command is executed by the parent script, so you do not need to enter it.
 
 
-1. USB 메모리를 Eddy에 장착한다.
+### USB 메모리를 Eddy에 장착한다.
