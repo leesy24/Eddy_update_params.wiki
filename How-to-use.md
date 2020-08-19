@@ -4,15 +4,18 @@ On Eddy...<br>
 아래 파일들을 Eddy의 /flash 디렉토리에 복사한다.<br>
 Copy the following files to /flash directory on Eddy.<br>
 
+```
     # ls -al
     ...           
     -rwxr-xr-x    1 root     root          631 Jul  9 06:05 mount_usb.sh
     -rwxr-xr-x    1 root     root          738 Jul  9 06:05 update_params.sh
     ...
+```
 
 시작 스크립트에 update_params.sh 와 & 를 추가한다. (예. ttySerial.sh)<br>
 Add update_params.sh with & on start script(ex. ttySerial.sh)<br>
 
+```
     #! /bin/sh
     
     ## This file:  /flash/ttySerial.sh
@@ -29,4 +32,8 @@ Add update_params.sh with & on start script(ex. ttySerial.sh)<br>
 
     while true; do
     ....
+```
 
+set_params.sh 파일을 USB 메모리에 복사한다.
+
+USB 메모리를 Eddy에 장착한다.
