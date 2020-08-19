@@ -5,35 +5,43 @@ On Eddy...<br>
 Copy the following files to /flash directory on Eddy.<br>
 
 ```
-    # ls -al
-    ...           
-    -rwxr-xr-x    1 root     root          631 Jul  9 06:05 mount_usb.sh
-    -rwxr-xr-x    1 root     root          738 Jul  9 06:05 update_params.sh
-    ...
+# ls -al
+...           
+-rwxr-xr-x    1 root     root          631 Jul  9 06:05 mount_usb.sh
+-rwxr-xr-x    1 root     root          738 Jul  9 06:05 update_params.sh
+...
 ```
 
 시작 스크립트에 update_params.sh 와 & 를 추가한다. (예. ttySerial.sh)<br>
 Add update_params.sh with & on start script(ex. ttySerial.sh)<br>
 
 ```
-    #! /bin/sh
-    
-    ## This file:  /flash/ttySerial.sh
-    ## 
-    ## USE from :  /etc/init.d/S50ttySerial
-    ##
-    ## --------------------------------------------
-    
-    ip address add 10.0.0.223/16 dev eth0
-    ## ---(USE for DPS2590 IP with 192.168.0.223)-- ##
-    sleep 1
+#! /bin/sh
 
-    /flash/update_params.sh &
+## This file:  /flash/ttySerial.sh
+## 
+## USE from :  /etc/init.d/S50ttySerial
+##
+## --------------------------------------------
 
-    while true; do
-    ....
+ip address add 10.0.0.223/16 dev eth0
+## ---(USE for DPS2590 IP with 192.168.0.223)-- ##
+sleep 1
+
+/flash/update_params.sh &
+
+while true; do
+...
 ```
 
 set_params.sh 파일을 USB 메모리에 복사한다.
+Eddy에 설정하려는 값을 아래 내용과 같은 형태로 USB 메모리의 set_params.sh 파일을 수정한다.
+
+```
+def name DEVICE_NAME
+
+def ip 192.168.0.223
+...
+```
 
 USB 메모리를 Eddy에 장착한다.
