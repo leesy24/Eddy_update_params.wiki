@@ -1,4 +1,4 @@
-Eddy에서...<br>
+### Eddy에서...<br>
 On Eddy...<br>
 
 ### 아래 파일들을 Eddy의 /flash 디렉토리에 복사한다.<br>
