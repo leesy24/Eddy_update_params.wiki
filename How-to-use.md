@@ -34,8 +34,8 @@ while true; do
 ...
 ```
 
-set_params.sh 파일을 USB 메모리에 복사한다.
-Eddy에 설정하려는 값을 아래 내용과 같은 형태로 USB 메모리의 set_params.sh 파일을 수정한다.
+set_params.sh 파일을 USB 메모리에 복사한다.<br>
+Eddy에 설정하려는 값을 아래 내용과 같은 형태로 USB 메모리의 set_params.sh 파일을 수정한다.<br>
 
 ```
 def name DEVICE_NAME
