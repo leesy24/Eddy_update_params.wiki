@@ -1,6 +1,9 @@
 ### Eddy에서...<br>
 On Eddy...<br>
 
+### 아래 링크에서 파일 다운로드한다.<br>
+* https://github.com/leesy24/Eddy_update_params/archive/master.zip
+
 ### 아래 파일들을 Eddy의 /flash 디렉토리에 복사한다.<br>
 Copy the following files to /flash directory on Eddy.<br>
 
