@@ -1,6 +1,3 @@
-### Eddy에서...<br>
-On Eddy...<br>
-
 ### 아래 링크에서 파일 다운로드한다.<br>
 * https://github.com/leesy24/Eddy_update_params/archive/master.zip
 
